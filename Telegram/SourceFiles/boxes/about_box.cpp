@@ -52,7 +52,7 @@ rpl::producer<TextWithEntities> Text2() {
 		lt_github_link,
 		rpl::single(tr::link(
 			"GitHub",
-			"https://stormgram.app")),
+			"https://caregram.app")),
 		tr::marked);
 }
 

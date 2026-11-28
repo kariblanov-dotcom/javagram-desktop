@@ -1,10 +1,10 @@
-#define MyAppShortName "StormGram"
-#define MyAppName "StormGram Desktop"
-#define MyAppPublisher "StormGram"
-#define MyAppURL "https://stormgram.app"
-#define MyAppExeName "StormGram.exe"
+#define MyAppShortName "Caregram"
+#define MyAppName "Caregram Desktop"
+#define MyAppPublisher "Caregram"
+#define MyAppURL "https://caregram.app"
+#define MyAppExeName "Caregram.exe"
 #define MyAppId "931A266D-A4AF-4DE1-A59A-AAC977626CA3"
-#define MyOutputBasePrefix "stormgram-setup"
+#define MyOutputBasePrefix "caregram-setup"
 #define CurrentYear GetDateTimeString('yyyy','','')
 
 [Setup]

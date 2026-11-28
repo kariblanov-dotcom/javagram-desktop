@@ -1,15 +1,15 @@
 [Desktop Entry]
-Name=StormGram Desktop
+Name=Caregram Desktop
 Comment=New era of messaging
-TryExec=StormGram
-Exec=StormGram -- %U
-Icon=org.stormgram.desktop
+TryExec=Caregram
+Exec=Caregram -- %U
+Icon=org.caregram.desktop
 Terminal=false
-StartupWMClass=StormGramDesktop
+StartupWMClass=CaregramDesktop
 Type=Application
 Categories=Chat;Network;InstantMessaging;Qt;
 MimeType=x-scheme-handler/tg;x-scheme-handler/tonsite;x-scheme-handler/ton;x-scheme-handler/srv;
-Keywords=tg;chat;im;messaging;messenger;sms;tdesktop;stormgram;
+Keywords=tg;chat;im;messaging;messenger;sms;tdesktop;caregram;
 Actions=quit;
 DBusActivatable=true
 SingleMainWindow=true
@@ -17,6 +17,6 @@ X-GNOME-UsesNotifications=true
 X-GNOME-SingleWindow=true
 
 [Desktop Action quit]
-Exec=StormGram -quit
-Name=Quit StormGram
+Exec=Caregram -quit
+Name=Quit Caregram
 Icon=application-exit

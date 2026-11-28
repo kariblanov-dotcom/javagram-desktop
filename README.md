@@ -1,16 +1,16 @@
-# StormGram
+# Caregram
 
-![StormGram](https://vjoy.cc/wp-content/uploads/2020/11/milye-anime-devushki-na-avu.jpg)
+![Caregram](https://vjoy.cc/wp-content/uploads/2020/11/milye-anime-devushki-na-avu.jpg)
 
 **One client. Every server you trust.**
 
-StormGram Desktop is a multi-server messenger built on the familiar Telegram
+Caregram Desktop is a multi-server messenger built on the familiar Telegram
 Desktop experience. Sign in to the official Telegram network, to a server your
 community publishes, or to a machine you run yourself — each account bound to
 its own server, all in one app. Private by design, comfortable to use, and free
 from lock-in.
 
-> **Desktop for Windows x64 and Android APK.** Builds are published in Releases. Subscribe: https://t.me/stormgramu
+> **Desktop for Windows x64 and Android APK.** Builds are published in Releases. Subscribe: https://t.me/caregramu
 
 > Built on **MTProto API layer 232**, on top of Telegram Desktop **7.3.3**.
 
@@ -20,19 +20,19 @@ from lock-in.
 
 | Platform | File | What it is |
 |---|---|---|
-| Desktop Windows x64 | `StormGram-windows-x64.exe` | StormGram Desktop client, portable EXE. |
-| Android | `StormGram-android.apk` | StormGram Android APK. |
-| Android source | `StormGram-APK-src.tar.gz` | Full Android smali/source tree. |
+| Desktop Windows x64 | `Caregram-windows-x64.exe` | Caregram Desktop client, portable EXE. |
+| Android | `Caregram-android.apk` | Caregram Android APK. |
+| Android source | `Caregram-APK-src.tar.gz` | Full Android smali/source tree. |
 | Checksums | `SHA256SUMS` | SHA256 for all published files. |
 
-All builds are in [Releases](https://github.com/kariblanov-dotcom/stormgram-desktop/releases).
+All builds are in [Releases](https://github.com/kariblanov-dotcom/caregram-desktop/releases).
 
-StormGram is an unofficial project by the team behind https://t.me/stormgramu.
+Caregram is an unofficial project by the team behind https://t.me/caregramu.
 It is not affiliated with Telegram FZ-LLC.
 
 ## Try it without setting anything up
 
-StormGram publishes a **public test server** in its server list, so it is already
+Caregram publishes a **public test server** in its server list, so it is already
 there when you sign in. On the server-selection screen, pick **Test server**
 instead of Telegram and sign in as usual.
 
@@ -53,10 +53,10 @@ in the same app and keep both.
 ## How multi-server works
 
 Every account is tied to a server, and you choose that server when you sign in.
-StormGram comes with ready-to-use options:
+Caregram comes with ready-to-use options:
 
 - **Telegram** — the official network, with your normal Telegram account;
-- **Published servers** — the ones the StormGram list names, fetched from a single address;
+- **Published servers** — the ones the Caregram list names, fetched from a single address;
 - **Custom** — any server you or your community runs.
 
 Several accounts on different servers stay cleanly separated — different
@@ -99,13 +99,13 @@ opening it pops the Add server box pre-filled with the address, and nothing else
 
 ## Versioning
 
-StormGram Desktop tracks the upstream Telegram Desktop version it is built from.
+Caregram Desktop tracks the upstream Telegram Desktop version it is built from.
 The About box and the left menu read that version and nothing more — there is no
-separate StormGram counter to keep in mind.
+separate Caregram counter to keep in mind.
 
 ## Releases
 
-Builds are published as GitHub releases. StormGram ships with self-update
+Builds are published as GitHub releases. Caregram ships with self-update
 disabled: its only reachable update feed would deliver the official Telegram
 package, which cannot run a non-Telegram server, so new builds are installed by
 hand from the Releases tab.

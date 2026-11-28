@@ -1,16 +1,16 @@
-AppName               StormGram Desktop
-ShortAppName          StormGram
-ApplicationName       StormGramDesktop
-CompanyName           StormGram
-BundleIdentifier      org.stormgram.desktop
-MacOSBundleIdentifier com.stormgram.StormGram
-AppXIdentityName      StormGram.StormGramDesktop
-AppXStartupTaskId     StormGramStartupTask
-OutputName            StormGram
-OutputBasePrefix      stormgram-setup
+AppName               Caregram Desktop
+ShortAppName          Caregram
+ApplicationName       CaregramDesktop
+CompanyName           Caregram
+BundleIdentifier      org.caregram.desktop
+MacOSBundleIdentifier com.caregram.Caregram
+AppXIdentityName      Caregram.CaregramDesktop
+AppXStartupTaskId     CaregramStartupTask
+OutputName            Caregram
+OutputBasePrefix      caregram-setup
 UrlScheme             srv
 AppId                 931A266D-A4AF-4DE1-A59A-AAC977626CA3
-Description           StormGram Desktop messenger
-Homepage              https://stormgram.app
-RemoteDomain          https://stormgram.app
+Description           Caregram Desktop messenger
+Homepage              https://caregram.app
+RemoteDomain          https://caregram.app
 BrandColor            9B51E0
